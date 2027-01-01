@@ -1,7 +1,7 @@
 
 # TryHackMe — Side Quest 10 — CYPHER CREEK • OPEN ALL NIGHT — “The Scaling of Mt. Ransummit”
 
-> **Private writeup. Not for publication before around New Year.** Flags, credentials and instance identifiers are redacted. Evidence files from the original package are not included in this repository; reference scripts are under `scripts/` with secrets redacted.
+> Part of the Advent of Cyber 2026 Sidequest writeup series by Spark.Cakes. Flags, credentials and instance identifiers are redacted. Evidence files from the original package are not included in this repository; reference scripts are under `scripts/` with secrets redacted.
 
 | | |
 |---|---|
